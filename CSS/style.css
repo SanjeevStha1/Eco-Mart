@@ -101,7 +101,7 @@ body {
 }
 
 .landing-content h1 {
-    font-size: 56px; /* 3.5rem * 16px */
+    font-size: 56px; 
     margin-bottom: 20px;
     font-family: 'Playfair Display', serif;
     line-height: 1.2;
@@ -109,7 +109,7 @@ body {
 }
 
 .landing-content p {
-    font-size: 24px; /* 1.5rem * 16px */
+    font-size: 24px; 
     margin-bottom: 30px;
     font-weight: 400;
     color: white;
@@ -437,14 +437,14 @@ body {
 
 .research-card p {
     font-size: 17px;
-    color: var(--text-light);
+    color: #374151;
     margin: 0 15px 12px;
 }
 
 .research-card a {
     font-size: 17px;
     font-weight: 600;
-    color: var(--forest);
+    color: #2f4739;
     text-decoration: none;
 }
 
@@ -925,7 +925,7 @@ body {
 
 
             /* ===============================
-                FOOTER
+                     Research Page
             ================================ */
 .research-header {
     background: linear-gradient(rgba(27, 67, 50, 0.9), rgba(27, 67, 50, 0.9));
