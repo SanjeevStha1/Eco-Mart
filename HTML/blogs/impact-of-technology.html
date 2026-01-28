@@ -10,15 +10,10 @@
         href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap"
         rel="stylesheet">
     <style>
-        :root {
-            --tech-cyan: #00f2ff;
-            --tech-blue: #0066ff;
-            --tech-dark: #0a0b10;
-            --tech-card: #151921;
-        }
+        /* Variables removed: using static values directly */
 
         body {
-            background-color: var(--tech-dark);
+            background-color: #0a0b10;
             color: #e0e0e0;
             font-family: 'Plus Jakarta Sans', sans-serif;
             margin: 0;
@@ -34,13 +29,14 @@
             background-position: center;
             background-attachment: fixed;
             text-align: center;
-            border-bottom: 2px solid var(--tech-cyan);
+            border-bottom: 2px solid #00f2ff;
         }
 
         .tech-hero h1 {
             font-family: 'Orbitron', sans-serif;
-            font-size: clamp(2.5rem, 8vw, 4.5rem);
-            color: var(--tech-cyan);
+            font-size: 64px;
+            /* Approximating clamp with static middle value */
+            color: #00f2ff;
             text-transform: uppercase;
             letter-spacing: 6px;
             margin-bottom: 20px;
@@ -48,7 +44,8 @@
         }
 
         .tech-hero p {
-            font-size: 1.3rem;
+            font-size: 20.8px;
+            /* 1.3rem * 16px */
             color: #aaa;
             max-width: 800px;
             margin: 0 auto;
@@ -64,7 +61,7 @@
         }
 
         .tech-card-body {
-            background: var(--tech-card);
+            background: #151921;
             border: 1px solid rgba(0, 242, 255, 0.15);
             border-radius: 32px;
             padding: 60px;
@@ -74,8 +71,9 @@
 
         .tech-section-title {
             font-family: 'Orbitron', sans-serif;
-            color: var(--tech-cyan);
-            font-size: 2rem;
+            color: #00f2ff;
+            font-size: 32px;
+            /* 2rem * 16px */
             margin-top: 50px;
             margin-bottom: 25px;
             display: flex;
@@ -87,14 +85,15 @@
             content: "";
             width: 40px;
             height: 3px;
-            background: linear-gradient(to right, var(--tech-cyan), transparent);
+            background: linear-gradient(to right, #00f2ff, transparent);
         }
 
         p {
             line-height: 1.9;
             margin-bottom: 30px;
             color: #d0d0d0;
-            font-size: 1.1rem;
+            font-size: 17.6px;
+            /* 1.1rem * 16px */
         }
 
         .tech-img-box {
@@ -128,13 +127,14 @@
         }
 
         .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            display: flex;
+            flex-wrap: wrap;
             gap: 25px;
             margin: 40px 0;
         }
 
         .stat-item {
+            flex: 1 1 250px;
             background: rgba(255, 255, 255, 0.04);
             padding: 30px;
             border-radius: 20px;
@@ -143,16 +143,17 @@
         }
 
         .stat-item:hover {
-            border-color: var(--tech-cyan);
+            border-color: #00f2ff;
             background: rgba(0, 242, 255, 0.05);
             transform: translateY(-5px);
         }
 
         .stat-item h4 {
-            color: var(--tech-cyan);
+            color: #00f2ff;
             margin: 0 0 10px;
             font-family: 'Orbitron', sans-serif;
-            font-size: 0.9rem;
+            font-size: 14.4px;
+            /* 0.9rem * 16px */
             text-transform: uppercase;
         }
 
@@ -165,7 +166,7 @@
 
         /* Nav Override */
         .navigation a:hover {
-            background-color: var(--tech-cyan) !important;
+            background-color: #00f2ff !important;
             color: #000 !important;
         }
 
@@ -186,7 +187,7 @@
         <section style="margin:0;">
             <div class="top" style="background: transparent; padding: 20px 0;">
                 <h1
-                    style="margin:0; padding:0; font-family: 'Orbitron', sans-serif; color: var(--tech-cyan); font-size: 32px; text-shadow: 0 0 15px rgba(0, 242, 255, 0.4);">
+                    style="margin:0; padding:0; font-family: 'Orbitron', sans-serif; color: #00f2ff; font-size: 32px; text-shadow: 0 0 15px rgba(0, 242, 255, 0.4);">
                     EcoMart</h1>
             </div>
         </section>
@@ -212,7 +213,7 @@
     <!-- Page Intro -->
     <div class="tech-hero">
         <div
-            style="background: rgba(0, 242, 255, 0.1); padding: 10px 25px; display: inline-block; border-radius: 50px; font-size: 14px; margin-bottom: 30px; color: var(--tech-cyan); border: 2px solid var(--tech-cyan); font-family: 'Orbitron', sans-serif; letter-spacing: 2px;">
+            style="background: rgba(0, 242, 255, 0.1); padding: 10px 25px; display: inline-block; border-radius: 50px; font-size: 14px; margin-bottom: 30px; color: #00f2ff; border: 2px solid #00f2ff; font-family: 'Orbitron', sans-serif; letter-spacing: 2px;">
             SYSTEM STATUS: ENGAGED
         </div>
         <h1>The Impact of Technology</h1>
@@ -292,7 +293,7 @@
         <div class="footer-content"
             style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 60px;">
             <div class="footer-column" style="text-align: left; flex: 1 1 300px;">
-                <h2 style="color: var(--tech-cyan); font-family: 'Orbitron', sans-serif; margin-bottom: 20px;">EcoMart
+                <h2 style="color: #00f2ff; font-family: 'Orbitron', sans-serif; margin-bottom: 20px;">EcoMart
                 </h2>
                 <p>Pushing the boundaries of sustainability through innovation and community-driven technology.</p>
             </div>

@@ -10,15 +10,10 @@
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Montserrat:wght@300;400;600&display=swap"
         rel="stylesheet">
     <style>
-        :root {
-            --biz-navy: #0f172a;
-            --biz-gold: #b17457;
-            --biz-cream: #f8fafc;
-            --biz-border: #e2e8f0;
-        }
+        /* Variables removed: using static values directly */
 
         body {
-            background-color: var(--biz-cream);
+            background-color: #f8fafc;
             color: #334155;
             font-family: 'Montserrat', sans-serif;
             margin: 0;
@@ -26,23 +21,25 @@
         }
 
         .biz-header-hero {
-            background-color: var(--biz-navy);
+            background-color: #0f172a;
             color: white;
             padding: 100px 20px;
             text-align: center;
-            border-bottom: 5px solid var(--biz-gold);
+            border-bottom: 5px solid #b17457;
         }
 
         .biz-header-hero h1 {
             font-family: 'Cinzel', serif;
-            font-size: 3.5rem;
+            font-size: 56px;
+            /* 3.5rem * 16px */
             margin-bottom: 20px;
             letter-spacing: 2px;
             color: #fff;
         }
 
         .biz-header-hero p {
-            font-size: 1.2rem;
+            font-size: 19.2px;
+            /* 1.2rem * 16px */
             max-width: 600px;
             margin: 0 auto;
             color: #94a3b8;
@@ -53,8 +50,8 @@
             max-width: 1100px;
             margin: 60px auto;
             padding: 0 40px;
-            display: grid;
-            grid-template-columns: 1fr;
+            display: flex;
+            flex-direction: column;
             gap: 60px;
         }
 
@@ -63,7 +60,7 @@
             padding: 80px;
             border-radius: 4px;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            border: 1px solid var(--biz-border);
+            border: 1px solid #e2e8f0;
             position: relative;
         }
 
@@ -74,12 +71,12 @@
             left: 20px;
             right: 20px;
             bottom: 20px;
-            border: 1px solid var(--biz-border);
+            border: 1px solid #e2e8f0;
             pointer-events: none;
         }
 
         .biz-tag {
-            background-color: var(--biz-gold);
+            background-color: #b17457;
             color: white;
             padding: 5px 15px;
             font-size: 12px;
@@ -92,10 +89,11 @@
 
         h2 {
             font-family: 'Cinzel', serif;
-            font-size: 2.2rem;
-            color: var(--biz-navy);
+            font-size: 35.2px;
+            /* 2.2rem * 16px */
+            color: #0f172a;
             margin-bottom: 30px;
-            border-bottom: 2px solid var(--biz-gold);
+            border-bottom: 2px solid #b17457;
             padding-bottom: 10px;
             display: inline-block;
         }
@@ -103,13 +101,14 @@
         p {
             line-height: 2;
             margin-bottom: 35px;
-            font-size: 1.05rem;
+            font-size: 16.8px;
+            /* 1.05rem * 16px */
             color: #475569;
         }
 
         .biz-img-wrapper {
             margin: 40px 0;
-            border: 10px solid var(--biz-cream);
+            border: 10px solid #f8fafc;
             box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
         }
 
@@ -119,29 +118,30 @@
         }
 
         .quote-block {
-            border-left: 5px solid var(--biz-gold);
+            border-left: 5px solid #b17457;
             padding: 20px 40px;
-            background: var(--biz-cream);
+            background: #f8fafc;
             font-style: italic;
             margin: 40px 0;
-            color: var(--biz-navy);
-            font-size: 1.2rem;
+            color: #0f172a;
+            font-size: 19.2px;
+            /* 1.2rem * 16px */
         }
 
         /* Nav Override */
         .navigation {
             background-color: #fff !important;
-            border-bottom: 1px solid var(--biz-border);
+            border-bottom: 1px solid #e2e8f0;
         }
 
         .navigation a:hover {
-            color: var(--biz-gold) !important;
+            color: #b17457 !important;
             background: transparent !important;
             text-decoration: underline;
         }
 
         .biz-footer {
-            background: var(--biz-navy);
+            background: #0f172a;
             color: #fff;
             padding: 60px 20px;
             text-align: center;
@@ -153,7 +153,7 @@
 
     <!-- Header -->
     <header>
-        <div class="top" style="background-color: var(--biz-navy); padding: 15px 0;">
+        <div class="top" style="background-color: #0f172a; padding: 15px 0;">
             <h1 style="color: #fff; font-family: 'Cinzel', serif; font-size: 28px;">EcoMart</h1>
         </div>
         <nav class="navigation" style="height: 60px; margin: 0; border-radius: 0; justify-content: center; gap: 0;">
@@ -220,7 +220,7 @@
         <div
             style="max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
             <div style="text-align: left;">
-                <h3 style="font-family: 'Cinzel', serif; color: var(--biz-gold);">EcoMart</h3>
+                <h3 style="font-family: 'Cinzel', serif; color: #b17457;">EcoMart</h3>
                 <p style="font-size: 14px; color: #94a3b8;">Strategic Sustainability for the Modern World.</p>
             </div>
             <div style="text-align: right; color: #94a3b8; font-size: 14px;">

@@ -101,7 +101,7 @@ body {
 }
 
 .landing-content h1 {
-    font-size: 3.5rem;
+    font-size: 56px; /* 3.5rem * 16px */
     margin-bottom: 20px;
     font-family: 'Playfair Display', serif;
     line-height: 1.2;
@@ -109,7 +109,7 @@ body {
 }
 
 .landing-content p {
-    font-size: 1.5rem;
+    font-size: 24px; /* 1.5rem * 16px */
     margin-bottom: 30px;
     font-weight: 400;
     color: white;
@@ -902,7 +902,7 @@ body {
 
 .conclusion-section h2 {
     color: #2f4739;
-    font-size: 2.8rem;
+    font-size: 44.8px; /* 2.8rem * 16px */
     margin-bottom: 20px;
     font-family: 'Playfair Display', serif;
 }
@@ -910,7 +910,7 @@ body {
 .conclusion-section p {
     max-width: 700px;
     margin: 0 auto 30px;
-    font-size: 1.2rem;
+    font-size: 19.2px; /* 1.2rem * 16px */
     color: #4b5563;
 }
 
@@ -938,14 +938,14 @@ body {
 
 .research-header h1 {
     font-family: 'Playfair Display', serif;
-    font-size: 3.5rem;
+    font-size: 56px; /* 3.5rem * 16px */
     margin-bottom: 20px;
 }
 
 .research-header p {
     max-width: 800px;
     margin: 0 auto;
-    font-size: 1.2rem;
+    font-size: 19.2px; /* 1.2rem * 16px */
     opacity: 0.9;
     line-height: 1.6;
 }
@@ -963,11 +963,19 @@ body {
     border-radius: 20px;
     padding: 50px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
+    display: flex;
+    flex-wrap: wrap;
     gap: 40px;
     margin-bottom: 50px;
     align-items: center;
+}
+
+.ref-visual {
+    flex: 1 1 350px;
+}
+
+.ref-info {
+    flex: 1.5 1 450px;
 }
 
 .ref-visual {
@@ -1002,7 +1010,7 @@ body {
 
 .ref-info h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 2.2rem;
+    font-size: 35.2px; /* 2.2rem * 16px */
     color: #1b4332;
     margin: 0 0 10px;
 }
@@ -1011,19 +1019,20 @@ body {
     color: #b08968;
     font-weight: 700;
     text-decoration: none;
-    font-size: 1.1rem;
+    font-size: 17.6px; /* 1.1rem * 16px */
     display: block;
     margin-bottom: 20px;
 }
 
 .analysis-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
     gap: 30px;
     margin-bottom: 50px;
 }
 
 .analysis-card {
+    flex: 1 1 300px;
     background: #ffffff;
     border-radius: 20px;
     padding: 35px;
@@ -1033,7 +1042,7 @@ body {
 
 .analysis-card h3 {
     color: #1b4332;
-    font-size: 1.4rem;
+    font-size: 22.4px; /* 1.4rem * 16px */
     margin-bottom: 20px;
     display: flex;
     align-items: center;
@@ -1082,7 +1091,7 @@ body {
     font-family: 'Playfair Display', serif;
     text-align: center;
     margin-bottom: 40px;
-    font-size: 2rem;
+    font-size: 32px; /* 2rem * 16px */
 }
 
 .comp-table {

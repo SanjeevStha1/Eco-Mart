@@ -10,20 +10,14 @@
     <style>
         @font-face {
             font-family: Plus Jakarta Sans;
-            src: url("../../assets/Fonts/PlusJakartaSans-VariableFont_wght.ttf"); 
-        } 
-        :root {
-            --emerald-bright: #10b981;
-            --emerald-dark: #064e3b;
-            --slate-bg: #0f172a;
-            --slate-card: #1e293b;
-            --slate-text: #94a3b8;
-            --white: #ffffff;
+            src: url("../../assets/Fonts/PlusJakartaSans-VariableFont_wght.ttf");
         }
+
+        /* Variables removed: using static values directly within styles */
 
         body {
             background-color: #0c111d;
-            color: var(--white);
+            color: #ffffff;
             font-family: 'Plus Jakarta Sans', sans-serif;
             margin: 0;
             padding: 0;
@@ -34,7 +28,7 @@
             background: linear-gradient(135deg, #0f172a 0%, #064e3b 100%);
             padding: 100px 20px;
             text-align: center;
-            border-bottom: 4px solid var(--emerald-bright);
+            border-bottom: 4px solid #10b981;
             position: relative;
             overflow: hidden;
         }
@@ -60,17 +54,19 @@
 
         .hero-title-box h1 {
             font-family: 'Outfit', sans-serif;
-            font-size: 4.5rem;
+            font-size: 72px;
+            /* 4.5rem * 16px */
             font-weight: 800;
             margin: 0;
             letter-spacing: -2px;
             text-transform: uppercase;
-            color: var(--white);
+            color: #ffffff;
         }
 
         .hero-title-box .role-label {
-            color: var(--emerald-bright);
-            font-size: 1rem;
+            color: #10b981;
+            font-size: 16px;
+            /* 1rem * 16px */
             font-weight: 600;
             letter-spacing: 6px;
             text-transform: uppercase;
@@ -99,7 +95,7 @@
         }
 
         .profile-card {
-            background: var(--slate-card);
+            background: #1e293b;
             border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 20px;
             padding: 15px;
@@ -142,16 +138,18 @@
         }
 
         .info-label {
-            color: var(--slate-text);
-            font-size: 0.85rem;
+            color: #94a3b8;
+            font-size: 13.6px;
+            /* 0.85rem * 16px */
             text-transform: uppercase;
             font-weight: 600;
         }
 
         .info-value {
             font-weight: 600;
-            color: var(--white);
-            font-size: 0.95rem;
+            color: #ffffff;
+            font-size: 15.2px;
+            /* 0.95rem * 16px */
         }
 
         /* --- Content Area --- */
@@ -163,7 +161,7 @@
         }
 
         .bento-block {
-            background: var(--slate-card);
+            background: #1e293b;
             border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 24px;
             padding: 40px;
@@ -172,13 +170,14 @@
 
         .bento-header {
             font-family: 'Outfit', sans-serif;
-            font-size: 1.5rem;
+            font-size: 24px;
+            /* 1.5rem * 16px */
             font-weight: 700;
             margin-bottom: 25px;
             display: flex;
             align-items: center;
             gap: 15px;
-            color: var(--emerald-bright);
+            color: #10b981;
         }
 
         .bento-header::after {
@@ -189,9 +188,10 @@
         }
 
         .bio-text {
-            font-size: 1.1rem;
+            font-size: 17.6px;
+            /* 1.1rem * 16px */
             line-height: 1.8;
-            color: var(--slate-text);
+            color: #94a3b8;
             margin: 0;
         }
 
@@ -204,10 +204,11 @@
 
         .skill-chip {
             background: rgba(16, 185, 129, 0.1);
-            color: var(--emerald-bright);
+            color: #10b981;
             padding: 8px 18px;
             border-radius: 50px;
-            font-size: 0.9rem;
+            font-size: 14.4px;
+            /* 0.9rem * 16px */
             font-weight: 600;
             border: 1px solid rgba(16, 185, 129, 0.2);
             transition: all 0.3s ease;
@@ -220,18 +221,19 @@
         /* Timeline Items */
         .edu-item {
             padding-left: 20px;
-            border-left: 2px solid var(--emerald-bright);
+            border-left: 2px solid #10b981;
             margin-bottom: 30px;
         }
 
         .edu-item h3 {
-            font-size: 1.4rem;
+            font-size: 22.4px;
+            /* 1.4rem * 16px */
             margin: 0 0 5px;
-            color: var(--white);
+            color: #ffffff;
         }
 
         .edu-sub {
-            color: var(--emerald-bright);
+            color: #10b981;
             font-weight: 600;
             margin-bottom: 10px;
             display: block;
@@ -243,7 +245,8 @@
             color: #166534;
             padding: 4px 12px;
             border-radius: 50px;
-            font-size: 0.75rem;
+            font-size: 12px;
+            /* 0.75rem * 16px */
             font-weight: 700;
             text-transform: uppercase;
         }
@@ -256,8 +259,8 @@
         }
 
         .navigation a:hover {
-            background: var(--emerald-bright) !important;
-            color: var(--slate-bg) !important;
+            background: #10b981 !important;
+            color: #0f172a !important;
         }
     </style>
 </head>
@@ -267,7 +270,7 @@
     <!-- Header (Synced with main Site) -->
     <header>
         <div class="top" style="background: transparent; padding: 20px 0;">
-            <h1 style="color: var(--white); font-family: 'Outfit', sans-serif;">EcoMart</h1>
+            <h1 style="color: #ffffff; font-family: 'Outfit', sans-serif;">EcoMart</h1>
         </div>
         <nav class="navigation" style="height: 60px; margin: 0; border-radius: 0; justify-content: center; gap: 0;">
             <ul style="padding: 0; gap: 50px; display: flex; list-style: none;">
@@ -315,8 +318,7 @@
             </div>
 
             <div class="profile-card" style="padding: 25px;">
-                <h4
-                    style="margin: 0 0 15px; font-size: 0.9rem; text-transform: uppercase; color: var(--emerald-bright);">
+                <h4 style="margin: 0 0 15px; font-size: 14.4px; text-transform: uppercase; color: #10b981;">
                     Languages</h4>
                 <div class="skill-grid">
                     <span class="skill-chip" style="background: transparent;">Nepali (Native)</span>
@@ -362,7 +364,8 @@
                 <div class="edu-item">
                     <h3>Global College International</h3>
                     <span class="edu-sub">A Level </span>
-                    <p class="bio-text">A level Graduate with subjects: Physics, Chemistry, Maths, Computer Science and General Paper.</p>
+                    <p class="bio-text">A level Graduate with subjects: Physics, Chemistry, Maths, Computer Science and
+                        General Paper.</p>
                     <span class="status-pill">Graduated</span>
                 </div>
             </div>
@@ -370,12 +373,27 @@
             <div class="bento-block">
                 <h2 class="bento-header">Certificates</h2>
                 <div class="skill-grid">
-                    <span class="skill-chip" style="border-radius: 8px;"><a href="../../assets/Certificate DSML Python.pdf" style="text-decoration: none; color: #10b981;"target="_blank">Data Science and Machine Learning in Python from Deerwalk Institute of Technology</a></span>
-                    <span class="skill-chip" style="border-radius: 8px;"><a href="../../assets/Certificate CS50 Python.pdf" style="text-decoration: none; color: #10b981;" target="_blank">CS50 Python from Harvard University</a></span>
-                    <span class="skill-chip" style="border-radius: 8px;"><a href="../../assets/AWS Gen AI certificate.pdf" style="text-decoration: none; color: #10b981;" target="_blank">AWS GEN AI Foundations</a></span>
-                    <span class="skill-chip" style="border-radius: 8px;"><a href="../../assets/AWS Cloud Foundations Certificate.pdf" style="text-decoration: none; color: #10b981;" target="_blank">AWS Cloud Foundations</a></span>
-                    <span class="skill-chip" style="border-radius: 8px;"><a href="../../assets/AWS ML foundations certificate.pdf" style="text-decoration: none; color: #10b981;" target="_blank">AWS ML Foundations</a></span>
-                    <span class="skill-chip" style="border-radius: 8px;"><a href="../../assets/AWS NLP Certificate.pdf" style="text-decoration: none; color: #10b981;" target="_blank">AWS ML NLP</a></span>
+                    <span class="skill-chip" style="border-radius: 8px;"><a
+                            href="../../assets/Certificate DSML Python.pdf"
+                            style="text-decoration: none; color: #10b981;" target="_blank">Data Science and Machine
+                            Learning in Python from Deerwalk Institute of Technology</a></span>
+                    <span class="skill-chip" style="border-radius: 8px;"><a
+                            href="../../assets/Certificate CS50 Python.pdf"
+                            style="text-decoration: none; color: #10b981;" target="_blank">CS50 Python from Harvard
+                            University</a></span>
+                    <span class="skill-chip" style="border-radius: 8px;"><a
+                            href="../../assets/AWS Gen AI certificate.pdf"
+                            style="text-decoration: none; color: #10b981;" target="_blank">AWS GEN AI
+                            Foundations</a></span>
+                    <span class="skill-chip" style="border-radius: 8px;"><a
+                            href="../../assets/AWS Cloud Foundations Certificate.pdf"
+                            style="text-decoration: none; color: #10b981;" target="_blank">AWS Cloud
+                            Foundations</a></span>
+                    <span class="skill-chip" style="border-radius: 8px;"><a
+                            href="../../assets/AWS ML foundations certificate.pdf"
+                            style="text-decoration: none; color: #10b981;" target="_blank">AWS ML Foundations</a></span>
+                    <span class="skill-chip" style="border-radius: 8px;"><a href="../../assets/AWS NLP Certificate.pdf"
+                            style="text-decoration: none; color: #10b981;" target="_blank">AWS ML NLP</a></span>
                 </div>
             </div>
             <div class="bento-block">
@@ -384,12 +402,12 @@
                     <a href="https://github.com/SanjeevStha1" target="_blank" class="skill-chip"
                         style="text-decoration: none; display: flex; align-items: center; gap: 8px;">
                         <span>GitHub</span>
-                        <span style="font-size: 0.8rem; opacity: 0.7;">@SanjeevStha1</span>
+                        <span style="font-size: 12.8px; opacity: 0.7;">@SanjeevStha1</span>
                     </a>
                     <a href="https://www.linkedin.com/in/sanjeev-shrestha-28117b2aa/" target="_blank" class="skill-chip"
                         style="text-decoration: none; display: flex; align-items: center; gap: 8px;">
                         <span>LinkedIn</span>
-                        <span style="font-size: 0.8rem; opacity: 0.7;">/sanjeev-shrestha</span>
+                        <span style="font-size: 12.8px; opacity: 0.7;">/sanjeev-shrestha</span>
                     </a>
                 </div>
             </div>
@@ -410,7 +428,7 @@
     <footer class="site-footer" style="background: #080c14; border-top: 1px solid rgba(16, 185, 129, 0.2);">
         <div class="footer-content">
             <div class="footer-column">
-                <h2 style="color: var(--emerald-bright); font-family: 'Outfit', sans-serif;">EcoMart</h2>
+                <h2 style="color: #10b981; font-family: 'Outfit', sans-serif;">EcoMart</h2>
                 <p>Leading the way in local zero-waste innovation.</p>
             </div>
             <div class="footer-column">

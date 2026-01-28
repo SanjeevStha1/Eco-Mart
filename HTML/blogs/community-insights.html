@@ -10,17 +10,11 @@
         href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Lora:italic,wght@400;700&display=swap"
         rel="stylesheet">
     <style>
-        :root {
-            --com-coral: #ff7d61;
-            --com-yellow: #ffcf56;
-            --com-teal: #4ecdc4;
-            --com-dark: #2f3e46;
-            --com-warm: #fff9f0;
-        }
+        /* Variables removed: using static values directly */
 
         body {
-            background-color: var(--com-warm);
-            color: var(--com-dark);
+            background-color: #fff9f0;
+            color: #2f3e46;
             font-family: 'Lora', serif;
             margin: 0;
             padding: 0;
@@ -28,20 +22,22 @@
 
         .comm-hero {
             padding: 100px 20px;
-            background: linear-gradient(135deg, var(--com-coral), var(--com-yellow));
+            background: linear-gradient(135deg, #ff7d61, #ffcf56);
             color: white;
             text-align: center;
         }
 
         .comm-hero h1 {
             font-family: 'Fredoka', sans-serif;
-            font-size: 4.5rem;
+            font-size: 72px;
+            /* 4.5rem * 16px */
             margin: 0 0 20px;
             text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
         }
 
         .comm-hero p {
-            font-size: 1.5rem;
+            font-size: 24px;
+            /* 1.5rem * 16px */
             max-width: 700px;
             margin: 0 auto;
             font-weight: 400;
@@ -58,14 +54,15 @@
             border-radius: 50px;
             padding: 60px;
             margin-bottom: 60px;
-            box-shadow: 20px 20px 0px var(--com-teal);
-            border: 2px solid var(--com-dark);
+            box-shadow: 20px 20px 0px #4ecdc4;
+            border: 2px solid #2f3e46;
         }
 
         h2 {
             font-family: 'Fredoka', sans-serif;
-            color: var(--com-coral);
-            font-size: 2.5rem;
+            color: #ff7d61;
+            font-size: 40px;
+            /* 2.5rem * 16px */
             margin-bottom: 30px;
             text-align: center;
         }
@@ -73,14 +70,16 @@
         p {
             line-height: 1.8;
             margin-bottom: 25px;
-            font-size: 1.15rem;
+            font-size: 18.4px;
+            /* 1.15rem * 16px */
         }
 
         .interview-box {
-            background: var(--com-yellow);
+            background: #ffcf56;
             padding: 40px;
             border-radius: 40px;
             display: flex;
+            flex-wrap: wrap;
             align-items: center;
             gap: 40px;
             margin: 50px 0;
@@ -106,7 +105,7 @@
         }
 
         .news-update {
-            border: 3px dashed var(--com-coral);
+            border: 3px dashed #ff7d61;
             padding: 40px;
             border-radius: 20px;
             background: rgba(255, 125, 97, 0.05);
@@ -114,32 +113,33 @@
 
         .news-update h3 {
             font-family: 'Fredoka', sans-serif;
-            color: var(--com-dark);
-            font-size: 1.8rem;
+            color: #2f3e46;
+            font-size: 28.8px;
+            /* 1.8rem * 16px */
             margin-top: 0;
         }
 
         /* Nav Override */
         .navigation {
             background-color: white !important;
-            border-bottom: 2px solid var(--com-dark) !important;
+            border-bottom: 2px solid #2f3e46 !important;
         }
 
         .navigation a:hover {
-            background-color: var(--com-yellow) !important;
-            color: var(--com-dark) !important;
-            box-shadow: 4px 4px 0px var(--com-dark);
+            background-color: #ffcf56 !important;
+            color: #2f3e46 !important;
+            box-shadow: 4px 4px 0px #2f3e46;
         }
 
         .comm-footer {
-            background: var(--com-dark);
+            background: #2f3e46;
             color: white;
             padding: 80px 20px;
             text-align: center;
         }
 
         .comm-footer h2 {
-            color: var(--com-yellow);
+            color: #ffcf56;
         }
     </style>
 </head>
@@ -148,8 +148,8 @@
 
     <!-- Header -->
     <header>
-        <div class="top" style="background-color: var(--com-dark); padding: 15px 0;">
-            <h1 style="font-family: 'Fredoka', sans-serif; color: var(--com-yellow); margin:0;">EcoMart</h1>
+        <div class="top" style="background-color: #2f3e46; padding: 15px 0;">
+            <h1 style="font-family: 'Fredoka', sans-serif; color: #ffcf56; margin:0;">EcoMart</h1>
         </div>
         <nav class="navigation" style="height: 60px; margin: 0; border-radius: 0; justify-content: center; gap: 0;">
             <ul style="padding: 0; gap: 50px; display: flex; list-style: none;">
@@ -175,7 +175,7 @@
             <h2>Community Success Stories</h2>
             <div style="text-align: center; margin-bottom: 40px;">
                 <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1200"
-                    alt="Community" style="width: 100%; border-radius: 30px; border: 3px solid var(--com-dark);">
+                    alt="Community" style="width: 100%; border-radius: 30px; border: 3px solid #2f3e46;">
             </div>
             <p>
                 Our community is full of inspiring stories! From neighborhood clean-up drives to schools adopting solar
