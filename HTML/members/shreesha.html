@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreesha Subedi | Portfolio</title>
+    
+    <!-- link to style.css  -->
+    
+    <link rel="stylesheet" href="test.css">
+    
+    <style>
+        /* Reset and basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f2f5;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #2c3e50;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #c577bb;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 5px 0;
+}
+
+.nav-links a:hover {
+    color: #c577bb;
+}
+
+/* Hero section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    margin-top: 0;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.name-highlight {
+    color: #ffd166;
+    font-weight: 700;
+}
+
+.hero-text {
+    font-size: 1.3rem;
+    margin-bottom: 35px;
+    opacity: 0.9;
+}
+
+.contact-btn {
+    display: inline-block;
+    background-color: #ffd166;
+    color: #2c3e50;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2rem;
+    transition: all 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #ffcc57;
+    transform: scale(1.05);
+}
+
+/* Section common styles */
+.section {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 60px;
+    color: #2c3e50;
+}
+
+/* About section */
+.about-box {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.about-box p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Education section */
+.edu-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.edu-card {
+    background: white;
+    padding: 35px 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s;
+    border-top: 5px solid #c577bb;
+}
+
+.edu-card:hover {
+    transform: translateY(-10px);
+}
+
+.edu-icon {
+    font-size: 3rem;
+    color: #c577bb;
+    margin-bottom: 20px;
+}
+
+.edu-card h3 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.school-name {
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.edu-year {
+    color: #666;
+    font-size: 1rem;
+}
+
+/* Skills section */
+.skills-box {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.skill-cat h3 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.skill-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.skill-tag {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: transform 0.3s;
+}
+
+.skill-tag:hover {
+    transform: scale(1.05);
+}
+
+/* Contact section */
+.contact-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.contact-icn {
+    font-size: 2rem;
+    color: #c577bb;
+    width: 60px;
+}
+
+.contact-item h3 {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.contact-link {
+    color: #2c3e50;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.contact-link:hover {
+    color: #c577bb;
+}
+
+.phone-number {
+    color: #2c3e50;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.social-section {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.social-section h3 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s;
+}
+
+.social-btn:nth-child(1) {
+    background-color: #333;
+    color: white;
+}
+
+.social-btn:nth-child(2) {
+    background-color: #0077b5;
+    color: white;
+}
+
+.social-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.footer-note {
+    margin-top: 15px;
+    font-size: 1rem;
+    color: #ccc;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+    
+    .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-text {
+        font-size: 1.1rem;
+    }
+    
+    .section {
+        padding: 60px 4%;
+    }
+    
+    .section-heading {
+        font-size: 2.3rem;
+    }
+    
+    .edu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .edu-card {
+        width: 100%;
+        max-width: 320px;
+    }
+    
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .social-btn {
+        width: 220px;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .section-heading {
+        font-size: 2rem;
+    }
+    
+    .about-box, .skills-box {
+        padding: 25px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2 class="logo">Shreesha</h2>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="name-highlight">Shreesha Subedi</span></h1>
+            <p class="hero-text">First year student learning web development</p>
+            <a href="#contact" class="contact-btn">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 class="section-heading">About Me</h2>
+        <div class="about-box">
+            <p>
+                I'm a first-year student at Islington College. Currently learning web development 
+                with HTML and CSS. I enjoy creating simple websites and learning new things about 
+                coding every day.
+            </p>
+            <p>
+                My goal is to become better at front-end development and build some cool projects 
+                during my studies.
+            </p>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+        <h2 class="section-heading">Education</h2>
+        <div class="edu-container">
+            <div class="edu-card">
+                <div class="edu-icon">
+                    <i class="fas fa-school"></i>
+                </div>
+                <h3>High School</h3>
+                <p class="school-name">Kathmandu Model College</p>
+                <p class="edu-year">2022 – 2024</p>
+            </div>
+
+            <div class="edu-card">
+                <div class="edu-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3>Bachelor's Degree</h3>
+                <p class="school-name">Islington College</p>
+                <p class="edu-year">2025 – Present</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2 class="section-heading">My Skills</h2>
+        <div class="skills-box">
+            <div class="skill-cat">
+                <h3>Web Development</h3>
+                <ul class="skill-list">
+                    <li class="skill-tag">HTML</li>
+                    <li class="skill-tag">CSS</li>
+                    <li class="skill-tag">Basic JavaScript</li>
+                    <li class="skill-tag">Git & GitHub</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2 class="section-heading">Get in Touch</h2>
+        <div class="contact-container">
+            <div class="contact-item">
+                <i class="fas fa-envelope contact-icn"></i>
+                <div>
+                    <h3>Email</h3>
+                    <a href="mailto:shreeshasubedi2018@gmail.com" class="contact-link">
+                        shreeshasubedi2018@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-phone contact-icn"></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p class="phone-number">+977 9822010675</p>
+                </div>
+            </div>
+
+            <div class="social-section">
+                <h3>Find me online</h3>
+                <div class="social-links">
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="#" class="social-btn">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Shreesha Subedi. Student Portfolio.</p>
+            <p class="footer-note">Made with HTML & CSS</p>
+        </div>
+    </footer>
+
+</body>
+</html>

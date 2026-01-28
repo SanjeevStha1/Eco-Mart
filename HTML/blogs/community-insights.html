@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community & Insights | EcoMart Blog</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Lora:italic,wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --com-coral: #ff7d61;
+            --com-yellow: #ffcf56;
+            --com-teal: #4ecdc4;
+            --com-dark: #2f3e46;
+            --com-warm: #fff9f0;
+        }
+
+        body {
+            background-color: var(--com-warm);
+            color: var(--com-dark);
+            font-family: 'Lora', serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .comm-hero {
+            padding: 100px 20px;
+            background: linear-gradient(135deg, var(--com-coral), var(--com-yellow));
+            color: white;
+            text-align: center;
+        }
+
+        .comm-hero h1 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 4.5rem;
+            margin: 0 0 20px;
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
+        }
+
+        .comm-hero p {
+            font-size: 1.5rem;
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        .comm-content {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .story-section {
+            background: white;
+            border-radius: 50px;
+            padding: 60px;
+            margin-bottom: 60px;
+            box-shadow: 20px 20px 0px var(--com-teal);
+            border: 2px solid var(--com-dark);
+        }
+
+        h2 {
+            font-family: 'Fredoka', sans-serif;
+            color: var(--com-coral);
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        p {
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-size: 1.15rem;
+        }
+
+        .interview-box {
+            background: var(--com-yellow);
+            padding: 40px;
+            border-radius: 40px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin: 50px 0;
+        }
+
+        .interview-text {
+            flex: 1;
+        }
+
+        .image-circle {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid white;
+            flex-shrink: 0;
+        }
+
+        .image-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .news-update {
+            border: 3px dashed var(--com-coral);
+            padding: 40px;
+            border-radius: 20px;
+            background: rgba(255, 125, 97, 0.05);
+        }
+
+        .news-update h3 {
+            font-family: 'Fredoka', sans-serif;
+            color: var(--com-dark);
+            font-size: 1.8rem;
+            margin-top: 0;
+        }
+
+        /* Nav Override */
+        .navigation {
+            background-color: white !important;
+            border-bottom: 2px solid var(--com-dark) !important;
+        }
+
+        .navigation a:hover {
+            background-color: var(--com-yellow) !important;
+            color: var(--com-dark) !important;
+            box-shadow: 4px 4px 0px var(--com-dark);
+        }
+
+        .comm-footer {
+            background: var(--com-dark);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .comm-footer h2 {
+            color: var(--com-yellow);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="top" style="background-color: var(--com-dark); padding: 15px 0;">
+            <h1 style="font-family: 'Fredoka', sans-serif; color: var(--com-yellow); margin:0;">EcoMart</h1>
+        </div>
+        <nav class="navigation" style="height: 60px; margin: 0; border-radius: 0; justify-content: center; gap: 0;">
+            <ul style="padding: 0; gap: 50px; display: flex; list-style: none;">
+                <li><a href="../index.html" style="font-size: 18px; font-family: 'Fredoka', sans-serif;">Home</a></li>
+                <li><a href="../products.html" style="font-size: 18px; font-family: 'Fredoka', sans-serif;">Products</a>
+                </li>
+                <li><a href="../blog.html" style="font-size: 18px; font-family: 'Fredoka', sans-serif;">Blogs</a></li>
+                <li><a href="../research.html" style="font-size: 18px; font-family: 'Fredoka', sans-serif;">Research</a>
+                </li>
+                <li><a href="../about.html" style="font-size: 18px; font-family: 'Fredoka', sans-serif;">About Us</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="comm-hero">
+        <h1>Community & Insights</h1>
+        <p>News, interviews, and stories from the heart of the sustainable movement.</p>
+    </section>
+
+    <main class="comm-content">
+        <article class="story-section">
+            <h2>Community Success Stories</h2>
+            <div style="text-align: center; margin-bottom: 40px;">
+                <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1200"
+                    alt="Community" style="width: 100%; border-radius: 30px; border: 3px solid var(--com-dark);">
+            </div>
+            <p>
+                Our community is full of inspiring stories! From neighborhood clean-up drives to schools adopting solar
+                power, real people are making a real difference. We love sharing these successes to inspire others to
+                take action in their own local communities.
+            </p>
+            <p>
+                Meet <strong>Sarah</strong>, who started a community garden in her apartment complex, or the
+                <strong>Green Team</strong> at Lincoln High, who successfully campaigned for plastic-free cafeterias.
+                These stories remind us that change starts at the grassroots level and that everyone has the power to
+                contribute.
+            </p>
+        </article>
+
+        <section class="interview-box">
+            <div class="interview-text">
+                <h2>Expert Insights</h2>
+                <p>
+                    We regularly chat with industry leaders who are pioneering eco-friendly innovations. From zero-waste
+                    fashion designers to renewable energy advocates, these experts share valuable insights into the
+                    challenges and triumphs of building a greener economy.
+                </p>
+                <p style="font-style: italic; color: #555;">
+                    Stay tuned! We are currently scheduling conversations with local organic farmers and packaging
+                    innovators.
+                </p>
+            </div>
+            <div class="image-circle">
+                <img src="https://images.unsplash.com/photo-1576156858653-b2cd723f03b5?auto=format&fit=crop&w=800"
+                    alt="Expert">
+            </div>
+        </section>
+
+        <article class="news-update">
+            <h3>Latest Environmental News</h3>
+            <p>
+                Staying informed is the first step toward action. Recent reports highlight the urgency of biodiversity
+                loss and the importance of protecting our oceans. However, there is also good news: renewable energy
+                adoption is at an all-time high, and more nations are committing to net-zero targets.
+            </p>
+            <div style="text-align: center; padding: 20px 0;">
+                <img src="../../assets/newsandupdates.webp" alt="News" style="max-width: 100%; border-radius: 10px;">
+            </div>
+            <p>
+                Keep an eye on upcoming climate summits and policy changes. New regulations on single-use plastics are
+                coming into effect in many regions, signaling a global shift towards circular economies.
+            </p>
+        </article>
+    </main>
+
+    <footer class="comm-footer">
+        <h2>Growing Together</h2>
+        <p>Join the EcoMart community and be part of the change.</p>
+        <div style="margin-top: 40px; font-size: 14px; opacity: 0.7;">
+            © 2026 EcoMart Community Hub. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="../../JS/script.js"></script>
+</body>
+
+</html>
